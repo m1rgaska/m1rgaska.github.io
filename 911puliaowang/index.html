@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911曝料网每日大赛_每日赛事资讯与挑战榜单_911曝料网</title>
+<meta name="description" content="911曝料网每日大赛是专注每日创意挑战与赛事曝料的资讯平台，提供每日大赛榜单、参赛攻略、作品点评与活动预告，记录每一位创作者的日常竞技。">
+<meta name="keywords" content="911曝料网每日大赛,每日大赛,赛事资讯,挑战榜,原创大赛">
+<meta name="author" content="911曝料网每日大赛">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="911曝料网每日大赛_每日赛事资讯与挑战榜单">
+<meta property="og:description" content="911曝料网每日大赛每日更新赛事榜单、创作挑战与作品点评，陪伴创作者持续进步。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-2:#ff5a3c;
+  --brand-soft:#e9f0ff;
+  --ink:#111823;
+  --ink-2:#3c4a5e;
+  --muted:#6b7a90;
+  --line:#dfe6f2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#0f9d6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,90,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6rem}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1rem}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.sec{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--brand);font-weight:700;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;margin-bottom:.4rem}
+.sec-head p{color:var(--ink-2);margin:0}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;letter-spacing:.01em}
+.logo .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#4f8cff);color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;box-shadow:0 6px 14px rgba(31,94,255,.32)}
+.nav-links{display:flex;align-items:center;gap:.15rem}
+.nav-links a{padding:.5rem .72rem;border-radius:10px;font-size:.93rem;color:var(--ink-2);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:none;cursor:pointer;font-family:inherit;font-size:.92rem;font-weight:600;padding:.62rem 1.1rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#4f8cff);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,94,255,.36)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.burger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3.5px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef3ff 0%,#f6f8fc 55%,#fff 100%);border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(31,94,255,.16),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.2rem,5vw,3.6rem) 0}
+.hero .tag{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.8rem;color:var(--brand);font-weight:600;margin-bottom:1rem;box-shadow:var(--shadow)}
+.hero .tag i{width:7px;height:7px;border-radius:50%;background:var(--brand-2);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1.5rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;max-width:30rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.3rem;color:var(--brand)}
+.stat span{font-size:.78rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(20,40,90,.16);transform:rotate(-1.4deg);border:6px solid #fff;background:#fff}
+.hero-visual .badge{position:absolute;bottom:-14px;left:12px;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.84rem;border:1px solid var(--line)}
+.hero-visual .badge b{color:var(--brand-2)}
+
+/* ticker */
+.ticker{background:#111823;color:#fff;overflow:hidden}
+.ticker-inner{display:flex;gap:2.4rem;white-space:nowrap;padding:.7rem 0;font-size:.85rem;animation:slide 26s linear infinite}
+.ticker-inner span{opacity:.9}
+.ticker-inner b{color:#ffb037}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8ff}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.icon{width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.7rem;font-weight:700}
+.icon.alt{background:#fff1ec;color:var(--brand-2)}
+.icon.ok{background:#e6f7f0;color:var(--ok)}
+
+/* ranking */
+.rank-tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.1rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s}
+.tab:hover{background:var(--brand-soft);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .9rem;min-width:min(280px,100%)}
+.search input{border:none;outline:none;font-family:inherit;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.search input::placeholder{color:#9aa8bd}
+.rank-list{display:grid;gap:.65rem}
+.rank-item{display:flex;align-items:center;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.78rem .95rem;transition:.2s}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#c9d8ff}
+.rank-no{width:30px;height:30px;flex:0 0 30px;border-radius:9px;background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.86rem;display:grid;place-items:center}
+.rank-item:nth-child(1) .rank-no{background:#ffe9c9;color:#b96a00}
+.rank-item:nth-child(2) .rank-no{background:#e8eefc;color:#3a5ea8}
+.rank-item:nth-child(3) .rank-no{background:#fde8e4;color:#c0442b}
+.rank-main{flex:1;min-width:0}
+.rank-main b{display:block;font-size:.97rem}
+.rank-main em{font-style:normal;font-size:.8rem;color:var(--muted)}
+.like-btn{margin-left:auto;display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .72rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;white-space:nowrap}
+.like-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.like-btn.liked{background:#eaf1ff;border-color:var(--brand);color:var(--brand);font-weight:700}
+.empty{text-align:center;color:var(--muted);padding:1.6rem;border:1px dashed var(--line);border-radius:14px;display:none}
+
+/* featured */
+.feature-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1.3rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.article-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#eef3ff}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article-card:hover .thumb img{transform:scale(1.05)}
+.article-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.meta{font-size:.78rem;color:var(--muted);margin-bottom:.4rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.article-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.article-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;flex-wrap:wrap}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.active{background:#fff1ec;border-color:var(--brand-2);color:var(--brand-2);font-weight:700}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;margin-bottom:.7rem}
+.faq h3{margin:0}
+.faq button{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq button:hover{background:#fbfcff}
+.faq .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq.open .plus{transform:rotate(45deg)}
+.faq .panel{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq.open .panel{display:block}
+
+/* about / table */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.about-grid .pic{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-grid .pic img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:.9rem;box-shadow:var(--shadow)}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f5ff;color:var(--ink);font-weight:700}
+tbody tr:hover{background:#fbfdff}
+tbody tr:last-child td{border-bottom:none}
+
+/* newsletter */
+.cta{background:linear-gradient(135deg,#12224d,#1f5eff);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;box-shadow:0 22px 44px rgba(31,94,255,.22)}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.form{display:flex;gap:.6rem;flex-wrap:wrap}
+.form input{flex:1;min-width:180px;border:none;border-radius:999px;padding:.8rem 1.05rem;font-family:inherit;font-size:.93rem;outline:none}
+.form .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.form .btn-primary:hover{background:#eef3ff}
+.hint{font-size:.78rem;color:rgba(255,255,255,.72);margin-top:.6rem}
+
+/* footer */
+footer.site{background:#0d1522;color:#b9c6d8;margin-top:clamp(2rem,5vw,3.4rem);padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site a{color:#b9c6d8;font-size:.9rem;transition:.2s}
+footer.site a:hover{color:#fff}
+footer.site li{margin-bottom:.45rem}
+.foot-brand p{font-size:.88rem;max-width:26rem;color:#9dafc6}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b9db5}
+
+/* misc */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#111823;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{position:fixed;right:16px;bottom:22px;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.modal{position:fixed;inset:0;background:rgba(13,21,34,.55);display:none;place-items:center;padding:1.2rem;z-index:100}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 30px 60px rgba(0,0,0,.3);animation:pop .22s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:.75rem;font-family:inherit;font-size:.92rem;resize:vertical;min-height:96px;outline:none}
+textarea:focus{border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .hero-grid,.feature-grid,.about-grid,.cta{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;display:none;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .burger{display:block}
+  .nav-actions .btn{display:none}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .rank-tools{flex-direction:column;align-items:stretch}
+  .cta{padding:1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="911曝料网每日大赛 首页">
+      <span class="mark">911</span>
+      <span>911曝料网每日大赛</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">平台简介</a>
+      <a href="#rank">每日榜单</a>
+      <a href="#feature">精选作品</a>
+      <a href="#rules">赛事规则</a>
+      <a href="#schedule">赛程日历</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="openSubmit" type="button">投稿入口</button>
+      <button class="btn btn-primary" onclick="document.getElementById('rank').scrollIntoView()" type="button">查看今日榜单</button>
+      <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag"><i></i> 每日 20:00 更新 · 第 348 期</span>
+        <h1>911曝料网<span>每日大赛</span>，让每一天都有值得被记录的作品</h1>
+        <p class="lead">911曝料网每日大赛是一个专注日常创意挑战与赛事资讯的线上平台。这里每天发布一道主题命题，汇聚摄影、短视频、插画、文案与设计五条赛道，用清晰的评分规则与公开的榜单，把创作者的努力变成看得见的成长轨迹。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="document.getElementById('rank').scrollIntoView()" type="button">进入今日榜单</button>
+          <a class="btn btn-ghost" href="#rules">了解赛事规则</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>348</b><span>已举办期数</span></div>
+          <div class="stat"><b>2.7万</b><span>累计参赛作品</span></div>
+          <div class="stat"><b>19小时</b><span>日均撮合评审</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="911曝料网每日大赛创作者在活动现场进行摄影创作" loading="lazy" width="900" height="600">
+        </div>
+        <div class="badge"><b>+18%</b><span>本周参赛作品环比提升</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>今日命题：<b>城市缝隙里的光</b></span>
+      <span>本期截止：12月3日 23:59</span>
+      <span>评审团席位：14 位</span>
+      <span>热门赛道：短视频 / 摄影</span>
+      <span>本期奖项：双周创作者专访</span>
+      <span>今日命题：<b>城市缝隙里的光</b></span>
+      <span>本期截止：12月3日 23:59</span>
+      <span>评审团席位：14 位</span>
+      <span>热门赛道：短视频 / 摄影</span>
+      <span>本期奖项：双周创作者专访</span>
+    </div>
+  </div>
+
+  <section class="sec" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">About</div>
+        <h2>911曝料网每日大赛在做什么</h2>
+        <p>我们用“每日一题”的方式，让创作变成一种可坚持的日常习惯。平台不追求一次性的爆款，而是希望把零散的灵感收集起来，形成一条清晰可见的成长曲线。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>每日命题，低门槛参与</h3>
+          <p>命题由编辑团队与往届冠军共同拟定，题材覆盖城市观察、日常物件、光影练习与情绪叙事。参与者只需提交一张图片、一段短片或一段文案，即可加入当天的大赛榜单。</p>
+        </article>
+        <article class="card">
+          <div class="icon alt">02</div>
+          <h3>公开评分，过程透明</h3>
+          <p>每件作品都会获得创意、完成度、主题契合度三项评分，满分为 100 分。评分细则与评审备注同步公示，参赛者可以在作品页看到自己的得分构成与改进建议。</p>
+        </article>
+        <article class="card">
+          <div class="icon ok">03</div>
+          <h3>资讯与曝料，双向连接</h3>
+          <p>除了赛事本身，911曝料网每日大赛还负责梳理赛事幕后动态、评审团队访谈与赛道趋势，让关注的人第一时间了解命题的变化逻辑和近期受到认可的创作方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rank" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Daily Ranking</div>
+        <h2>今日大赛实时榜单</h2>
+        <p>以下为 911曝料网每日大赛第 348 期的实时排名，支持按赛道筛选与关键词搜索。榜单每两小时刷新一次，最终结果于当日 23:59 截止后公示。</p>
+      </div>
+      <div class="rank-tools">
+        <div class="tabs" role="tablist" aria-label="赛道筛选">
+          <button class="tab active" data-cat="all" type="button" role="tab" aria-selected="true">全部赛道</button>
+          <button class="tab" data-cat="photo" type="button" role="tab" aria-selected="false">摄影</button>
+          <button class="tab" data-cat="video" type="button" role="tab" aria-selected="false">短视频</button>
+          <button class="tab" data-cat="copy" type="button" role="tab" aria-selected="false">文案</button>
+          <button class="tab" data-cat="design" type="button" role="tab" aria-selected="false">设计</button>
+        </div>
+        <label class="search">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="rankSearch" placeholder="搜索作品、作者或关键词" aria-label="搜索榜单作品">
+        </label>
+      </div>
+      <div class="rank-list" id="rankList">
+        <div class="rank-item" data-cat="photo" data-key="城市缝隙里的光 林望舒 摄影 晨光 巷弄">
+          <div class="rank-no">1</div>
+          <div class="rank-main"><b>《窄巷的第七分钟》</b><em>林望舒 · 摄影 · 创意 32 / 完成度 29 / 契合 33</em></div>
+          <button class="like-btn" type="button" aria-label="为《窄巷的第七分钟》点赞"><span>♥</span><span class="cnt">286</span></button>
+        </div>
+        <div class="rank-item" data-cat="video" data-key="早高峰 地铁 光 短视频 陈墨">
+          <div class="rank-no">2</div>
+          <div class="rank-main"><b>《三分钟早高峰》</b><em>陈墨 · 短视频 · 创意 31 / 完成度 30 / 契合 32</em></div>
+          <button class="like-btn" type="button" aria-label="为《三分钟早高峰》点赞"><span>♥</span><span class="cnt">251</span></button>
+        </div>
+        <div class="rank-item" data-cat="copy" data-key="文案 城市 缝隙 苏景行">
+          <div class="rank-no">3</div>
+          <div class="rank-main"><b>《给缝隙留一行字》</b><em>苏景行 · 文案 · 创意 33 / 完成度 27 / 契合 33</em></div>
+          <button class="like-btn" type="button" aria-label="为《给缝隙留一行字》点赞"><span>♥</span><span class="cnt">197</span></button>
+        </div>
+        <div class="rank-item" data-cat="design" data-key="设计 海报 光影 何雨桐">
+          <div class="rank-no">4</div>
+          <div class="rank-main"><b>《光的切片》</b><em>何雨桐 · 设计 · 创意 30 / 完成度 29 / 契合 31</em></div>
+          <button class="like-btn" type="button" aria-label="为《光的切片》点赞"><span>♥</span><span class="cnt">164</span></button>
+        </div>
+        <div class="rank-item" data-cat="photo" data-key="摄影 天桥 逆光 郑一舟">
+          <div class="rank-no">5</div>
+          <div class="rank-main"><b>《天桥下方的逆光》</b><em>郑一舟 · 摄影 · 创意 29 / 完成度 30 / 契合 29</em></div>
+          <button class="like-btn" type="button" aria-label="为《天桥下方的逆光》点赞"><span>♥</span><span class="cnt">143</span></button>
+        </div>
+        <div class="rank-item" data-cat="video" data-key="短视频 出租车 窗 姜小满">
+          <div class="rank-no">6</div>
+          <div class="rank-main"><b>《车窗上的城市速写》</b><em>姜小满 · 短视频 · 创意 28 / 完成度 28 / 契合 31</em></div>
+          <button class="like-btn" type="button" aria-label="为《车窗上的城市速写》点赞"><span>♥</span><span class="cnt">118</span></button>
+        </div>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的作品，换个关键词试试，或切换到“全部赛道”查看完整榜单。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Featured</div>
+        <h2>本期精选与创作点评</h2>
+        <p>每一期 911曝料网每日大赛都会挑选三件风格差异明显的作品，由评审团给出可执行的点评。这些点评既是学习材料，也是下一期命题的灵感来源。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="article-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=70" alt="911曝料网每日大赛摄影组精选作品，逆光中的城市街巷" loading="lazy" width="900" height="500">
+          </div>
+          <div class="article-body">
+            <div class="meta"><span>摄影赛道</span><span>12月3日</span><span>评审点评</span></div>
+            <h3>把“缝隙”当成主体，而不是背景</h3>
+            <p>这件作品最聪明的地方，是放弃了完整街景的宏阔构图，把镜头压进两栋楼之间的狭窄通道。画面中仅有的一束斜光被有意安排在右下角，让观看者先看到光，再看到墙。评审团给出的建议是：亮度层次还可以再收一档，保留更多高光信息，后期不必过度提亮暗部。</p>
+            <div class="article-actions">
+              <button class="mini-btn fav" type="button" data-name="把“缝隙”当成主体">☆ 收藏</button>
+              <button class="mini-btn" type="button" onclick="copyLink('https://example.com/daily-911#feature')">复制链接</button>
+              <button class="mini-btn" type="button" onclick="shareTip()">分享提示</button>
+            </div>
+          </div>
+        </article>
+        <div class="grid">
+          <article class="article-card">
+            <div class="thumb">
+              <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="911曝料网每日大赛短视频赛道获奖作品画面" loading="lazy" width="900" height="500">
+            </div>
+            <div class="article-body">
+              <div class="meta"><span>短视频赛道</span><span>12月3日</span></div>
+              <h3>竖屏叙事：让节奏代替解说</h3>
+              <p>三分钟的视频里没有一句旁白，全部依靠环境声与剪辑点完成叙事。导演把清晨七点二十的第一班车作为开场，用两次跳切完成空间转移。这种处理方式很适合每日大赛的短周期创作，信息密度高，又不会让观众感到疲惫。</p>
+            </div>
+          </article>
+          <article class="article-card">
+            <div class="thumb">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="911曝料网每日大赛设计赛道海报与版面作品展示" loading="lazy" width="900" height="500">
+            </div>
+            <div class="article-body">
+              <div class="meta"><span>设计赛道</span><span>12月2日</span></div>
+              <h3>版面留白与关键词的落点</h3>
+              <p>当主题是“缝隙”，版面里的留白本身就该承担表达。这张海报把主标题压在画面中线偏左的位置，右侧保留大片空白，让“光”的概念由空间关系直接传递出来，而不是依赖解释性的图形。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rules" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Rules</div>
+        <h2>赛事规则与评分维度</h2>
+        <p>清晰的规则是每日大赛能够长期运转的基础。所有赛道共用同一套评分框架，但会按媒介特点调整权重。</p>
+      </div>
+      <div class="grid g2" style="align-items:start">
+        <div>
+          <h3>参与流程</h3>
+          <p>创作者在当日命题发布后，通过投稿入口提交作品，填写作品名称、赛道与不超过 120 字的作品说明。提交成功后会收到编号，用于查询评审进度。同一账号在同一期最多提交两件作品，已提交的作品可在截止前撤回修改一次。</p>
+          <h3>评分维度</h3>
+          <p>总分 100 分，其中创意 35 分、完成度 35 分、主题契合度 30 分。创意看重视角与表达方式的独特性；完成度考察技术质量与细节处理；主题契合度衡量作品对当日命题的回应程度。评审若判定作品与命题明显无关，可在备注中说明并降低契合分。</p>
+          <h3>违规处理</h3>
+          <p>平台不接受挪用他人作品、使用未授权素材或批量刷赞行为。一经核实，作品将从榜单移除，并记入账号观察名单。连续两次违规的账号，将被限制参与 911曝料网每日大赛相关活动三十天。</p>
+        </div>
+        <div>
+          <table>
+            <caption style="text-align:left;padding:.6rem .2rem;color:var(--muted);font-size:.84rem">各赛道提交要求一览</caption>
+            <thead>
+              <tr><th scope="col">赛道</th><th scope="col">形式</th><th scope="col">时长/尺寸</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>摄影</td><td>单张或组图</td><td>组图不超过 4 张</td></tr>
+              <tr><td>短视频</td><td>横竖屏均可</td><td>15 秒至 3 分钟</td></tr>
+              <tr><td>插画</td><td>静帧图像</td><td>长边不低于 1600px</td></tr>
+              <tr><td>文案</td><td>纯文字</td><td>300 字以内</td></tr>
+              <tr><td>设计</td><td>海报或版面</td><td>A3 比例优先</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--muted)">作品提交后默认授权平台在赛事展示与评选相关场景中使用，创作者保留署名权。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Schedule</div>
+        <h2>近期赛程与命题预告</h2>
+        <p>提前公布命题方向，方便创作者安排拍摄与制作时间。具体命题措辞将在发布当日 09:00 于平台首页确认。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="meta" style="margin-bottom:.4rem"><span>12月4日</span><span>摄影 / 插画</span></div>
+          <h3>命题预告：折叠的日常</h3>
+          <p>关注那些被反复使用、形状正在改变的物件：书页的折角、旧信封的封口、帆布包的褶皱。鼓励用近距离观察代替刻意摆拍。</p>
+        </article>
+        <article class="card">
+          <div class="meta" style="margin-bottom:.4rem"><span>12月5日</span><span>短视频赛道</span></div>
+          <h3>命题预告：一首歌的时间</h3>
+          <p>限定时长不超过 90 秒，围绕一段环境声展开。可以是街角的叫卖，也可以是厨房的水声，重点在于声音与画面的配合关系。</p>
+        </article>
+        <article class="card">
+          <div class="meta" style="margin-bottom:.4rem"><span>12月7日</span><span>文案 / 设计</span></div>
+          <h3>命题预告：未寄出的地址</h3>
+          <p>以一条从未抵达的地址为线索进行创作，文字要求克制，设计作品需呈现地址信息的视觉化处理，鼓励使用低饱和配色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Platform</div>
+        <h2>关于 911曝料网每日大赛</h2>
+        <p>我们相信，持续参与比一次性的高分更有价值。平台记录每一次提交的分数变化，帮助创作者找到自己的节奏。</p>
+      </div>
+      <div class="about-grid">
+        <div class="pic">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="911曝料网每日大赛评审团队在线讨论参赛作品" loading="lazy" width="900" height="675">
+        </div>
+        <div>
+          <h3>从一道命题开始的长期主义</h3>
+          <p>911曝料网每日大赛起步于一个小小的创作者群组，最初只是几个人在群里约定每天拍一张照片。随着参与人数增多，我们把这套方式整理成规范的命题机制、评分体系与榜单结构，让新加入的人也能快速理解规则、找到同类。</p>
+          <h3>评委从哪里来</h3>
+          <p>目前评审团由十四位成员组成，包括往期冠军、行业编辑与具备多年实践经验的创作者。评委不参与自己所在赛道的评分，以保证结果的独立性。每期结束后，评委会进行一次简短复盘，把争议作品的处理意见公示在榜单页。</p>
+          <h3>我们希望参与者带走什么</h3>
+          <p>比起名次，更希望参与者带走的是“完成”的习惯。每日大赛的周期很短，它迫使人在有限时间里做出判断：哪个角度值得拍，哪句话值得留，哪些细节可以放弃。这种训练会慢慢沉淀为稳定的创作能力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题解答</h2>
+        <p>关于参与方式、评分与展示，以下问题被提及最多。</p>
+      </div>
+      <div>
+        <div class="faq">
+          <h3><button type="button" aria-expanded="false">参加每日大赛需要付费吗？<span class="plus">+</span></button></h3>
+          <div class="panel"><p>不需要。911曝料网每日大赛的日常命题与榜单参与完全免费，平台也不向创作者收取评审费用。若未来推出线下活动或定制赛道，会提前在公告中说明相关安排。</p></div>
+        </div>
+        <div class="faq">
+          <h3><button type="button" aria-expanded="false">没有专业设备可以投稿吗？<span class="plus">+</span></button></h3>
+          <div class="panel"><p>可以。评分侧重创意与表达，设备不是决定因素。往期榜单中有不少作品由手机拍摄完成，关键在于对命题的理解与画面组织的取舍。</p></div>
+        </div>
+        <div class="faq">
+          <h3><button type="button" aria-expanded="false">榜单分数会打错吗？如何申诉？<span class="plus">+</span></button></h3>
+          <div class="panel"><p>评分由多位评审独立完成，出现计算错误的概率很低。若对分数存疑，可在结果公示后 48 小时内通过作品页的反馈入口提交申诉，平台会在三个工作日内复核并答复。</p></div>
+        </div>
+        <div class="faq">
+          <h3><button type="button" aria-expanded="false">同一作品可以重复投递不同命题吗？<span class="plus">+</span></button></h3>
+          <div class="panel"><p>不允许。每日大赛鼓励为当期命题专门创作。已用于其他期次的作品再次提交，会被判定为重复参与并从榜单移除，同时影响账号的后续评分权重。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅每日命题提醒</h2>
+          <p>每天 09:00 命题发布、20:00 榜单更新，订阅后我们会把一条简短的提醒发到你的邮箱，不打扰，但不错过。</p>
+        </div>
+        <div>
+          <form class="form" id="subForm">
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="hint">订阅即表示同意接收 911曝料网每日大赛命题与榜单通知，可随时退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>911曝料网每日大赛</h3>
+        <p>专注每日创意挑战与赛事资讯的线上平台，记录每一位创作者的日常竞技。每日 20:00 更新榜单，持续运营 348 期。</p>
+      </div>
+      <div>
+        <h3>赛事内容</h3>
+        <ul>
+          <li><a href="#rank">每日榜单</a></li>
+          <li><a href="#feature">精选点评</a></li>
+          <li><a href="#schedule">赛程预告</a></li>
+          <li><a href="#rules">赛事规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>赛道入口</h3>
+        <ul>
+          <li><a href="#rank">摄影赛道</a></li>
+          <li><a href="#rank">短视频赛道</a></li>
+          <li><a href="#rank">文案赛道</a></li>
+          <li><a href="#rank">设计赛道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与与支持</h3>
+        <ul>
+          <li><a href="#" id="footSubmit">投稿入口</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于平台</a></li>
+          <li><a href="#faq">申诉反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 911曝料网每日大赛 · 保留所有权利</span>
+      <span>本站赛事内容与原创挑战相关，信息以页面公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写作品名称与简要说明，提交后将生成查询编号。请确保作品为本期命题的原创内容。</p>
+    <form id="submitForm">
+      <label for="pName" style="font-size:.86rem;color:var(--ink-2)">作品名称</label>
+      <input id="pName" type="text" placeholder="例如：窄巷的第七分钟" required style="width:100%;margin:.35rem 0 .8rem;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;font-family:inherit;font-size:.92rem">
+      <label for="pDesc" style="font-size:.86rem;color:var(--ink-2)">作品说明</label>
+      <textarea id="pDesc" placeholder="用不超过 120 字说明创作思路" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeSubmit">取消</button>
+        <button class="btn btn-primary" type="submit">提交作品</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  const toast = document.getElementById('toast');
+  let tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(()=>toast.classList.remove('show'), 2200);
+  }
+  window.showToast = showToast;
+
+  /* 移动端导航折叠 */
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    const open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{ navLinks.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
+  });
+
+  /* 榜单筛选 + 搜索 */
+  const tabs = document.querySelectorAll('.tab');
+  const items = document.querySelectorAll('#rankList .rank-item');
+  const searchInput = document.getElementById('rankSearch');
+  const emptyTip = document.getElementById('emptyTip');
+  let currentCat = 'all';
+  function applyFilter(){
+    const q = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    items.forEach(el=>{
+      const catOk = currentCat === 'all' || el.dataset.cat === currentCat;
+      const keyOk = !q || (el.dataset.key + ' ' + el.textContent).toLowerCase().includes(q);
+      const show = catOk && keyOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  tabs.forEach(tab=>{
+    tab.addEventListener('click', ()=>{
+      tabs.forEach(t=>{ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      currentCat = tab.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const cnt = btn.querySelector('.cnt');
+      let n = parseInt(cnt.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        cnt.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        cnt.textContent = n + 1;
+        showToast('已为这件作品点赞，评审将参考人气数据');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      const name = btn.dataset.name || '该作品';
+      showToast(on ? '已将《' + name + '》加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  window.copyLink = function(url){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>showToast('链接已复制到剪贴板')).catch(()=>showToast('复制失败，请手动复制地址'));
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址');
+    }
+  };
+  /* 分享提示 */
+  window.shareTip = function(){
+    showToast('已生成分享卡片提示，可粘贴至社交平台');
+  };
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq button').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const box = btn.closest('.faq');
+      const open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', ()=>{
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+  /* 投稿弹窗 */
+  const modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('pName').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('footSubmit').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 投稿提交反馈 */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('pName').value.trim();
+    const code = 'D911-' + String(Math.floor(Math.random()*9000)+1000);
+    closeModal();
+    this.reset();
+    showToast('《' + name + '》已提交，查询编号 ' + code);
+  });
+
+  /* 订阅反馈 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const email = document.getElementById('subEmail').value.trim();
+    this.reset();
+    showToast('订阅成功，命题提醒将发送至 ' + email);
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"911曝料网每日大赛",
+  "alternateName":"911告料网每日大赛",
+  "url":"https://example.com/daily-911",
+  "description":"911曝料网每日大赛是专注每日创意挑战与赛事资讯的线上平台，提供每日大赛榜单、参赛攻略、作品点评与活动预告。",
+  "slogan":"让每一天都有值得被记录的作品",
+  "foundingDate":"2025-01-01"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"911曝料网每日大赛",
+  "url":"https://example.com/daily-911",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/daily-911?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+                </html>
