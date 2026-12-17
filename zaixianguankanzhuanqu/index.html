@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线观看专区国产_国产剧集在线播放_国产视频高清专区</title>
+<meta name="description" content="在线观看专区国产聚合国产剧集、国产电影与国产综艺，提供高清在线播放、分类筛选与更新资讯，支持多端流畅观看。">
+<meta name="keywords" content="在线观看专区国产,国产剧集在线播放,国产视频高清专区,国产电影,国产综艺">
+<link rel="canonical" href="https://example.com/zaixianguankan-quanqu-guochanguo">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f8fcf;
+  --brand-3:#7ec8f2;
+  --accent:#e2574c;
+  --ink:#182433;
+  --ink-2:#4a5a6b;
+  --line:#dbe6f0;
+  --bg:#f5f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+::selection{background:var(--brand-3);color:#0c2540}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.mainnav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:#eaf3fa;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand);cursor:pointer;
+}
+
+/* 搜索 */
+.searchbar{display:flex;gap:.5rem;align-items:center}
+.searchbar input{
+  width:200px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:#fbfdff;color:var(--ink);
+}
+.searchbar input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,143,207,.16)}
+.searchbar button{
+  border:none;border-radius:10px;padding:.5rem .9rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.9rem;font-weight:600;
+}
+.searchbar button:hover{background:var(--brand-2)}
+.search-hint{font-size:.85rem;color:var(--ink-2);margin:.4rem 0 0}
+
+/* 英雄区 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(126,200,242,.45),transparent 60%),
+    radial-gradient(700px 320px at 92% 0%,rgba(31,78,121,.30),transparent 58%),
+    linear-gradient(160deg,#eaf4fb 0%,#f7fbfe 70%);
+  border-bottom:1px solid var(--line);
+  padding:2.6rem 0 2.9rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.2rem;max-width:52ch}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--brand);font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.15rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,78,121,.24)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;position:relative;
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover}
+.hero-visual .cap{
+  position:absolute;left:0;right:0;bottom:0;padding:.85rem 1rem;
+  background:linear-gradient(transparent,rgba(12,37,64,.86));color:#fff;font-size:.88rem;
+}
+
+/* 通用 section */
+section{padding:2.6rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.3rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.25rem,2.4vw,1.75rem);margin:0;line-height:1.35}
+.sec-head h2::after{content:"";display:block;width:52px;height:4px;border-radius:99px;background:var(--brand-2);margin-top:.55rem}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.92rem;max-width:56ch}
+
+/* 统计条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(31,78,121,.06);
+  transition:transform .2s ease, box-shadow .2s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,78,121,.16)}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,78,121,.92);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:8px;font-weight:600;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.8rem;font-size:.8rem;color:#7b8a9b;margin-top:auto}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  padding:.6rem 1rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.18s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.is-on{background:#e8f4fc;border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeceb;border-color:#f2a9a2;color:var(--accent)}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 文章区 */
+.article-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1.4rem;align-items:start}
+.article-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.article-main h2{font-size:1.4rem;margin:.1rem 0 .7rem}
+.article-main h3{font-size:1.05rem;margin:1.3rem 0 .4rem;color:var(--brand)}
+.article-main p{margin:.55rem 0;color:#33445a}
+.sidebar{display:grid;gap:1rem}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.side-card h3{margin:.1rem 0 .7rem;font-size:1rem}
+.side-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.side-list li{font-size:.9rem;color:var(--ink-2);border-bottom:1px dashed var(--line);padding-bottom:.5rem}
+.side-list li:last-child{border-bottom:none;padding-bottom:0}
+.side-list a{font-weight:600}
+.rank{display:inline-block;width:20px;height:20px;border-radius:6px;background:#e8f4fc;color:var(--brand);font-size:.75rem;text-align:center;line-height:20px;font-weight:700;margin-right:.45rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4fafd}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* 投稿弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,37,64,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  width:min(460px,94vw);background:#fff;border-radius:16px;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(12,37,64,.35);
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;font-family:inherit;margin-top:.4rem;background:#fbfdff;color:var(--ink);
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#12283d;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s ease;z-index:120;
+  box-shadow:0 12px 30px rgba(12,37,64,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回顶 */
+.backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(31,78,121,.32);opacity:0;visibility:hidden;transition:.25s;
+  z-index:80;
+}
+.backtop.show{opacity:1;visibility:visible}
+.backtop:hover{background:var(--brand-2)}
+
+/* 页脚 */
+footer{
+  background:#12283d;color:#c9dcec;padding:2.2rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:.1rem 0 .7rem}
+footer p{font-size:.88rem;color:#9fb9cf;margin:.4rem 0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#c9dcec;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9bf;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem .8rem 1rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.2rem}
+  nav.mainnav a{padding:.7rem .6rem}
+  .header-inner{position:relative}
+  .searchbar{order:3;width:100%;margin-top:.5rem}
+  .header-inner{flex-wrap:wrap}
+  .searchbar input{width:100%}
+  .searchbar{flex:1 1 100%}
+  .hero{padding:1.8rem 0 2rem}
+  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:1.9rem 0}
+  .article-main{padding:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="在线观看专区国产 首页">
+      <span class="logo-mark">国</span>在线观看专区国产
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#shows">热播推荐</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="searchbar" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索国产剧集/电影/综艺" aria-label="搜索国产影视内容">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">国产剧集在线播放</span>
+          <span class="badge">国产视频高清专区</span>
+          <span class="badge">多端流畅观看</span>
+        </div>
+        <h1 id="hero-title">在线观看专区国产<span>，一站汇聚国产好内容</span></h1>
+        <p class="lead">
+          在线观看专区国产以国产剧集、国产电影与国产综艺为核心，按题材、年份与口碑精细分类，
+          提供清晰稳定的在线观看体验。无论你偏爱现实题材、古装传奇还是喜剧短片，都能在国产视频高清专区里快速找到想看的内容。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">浏览热播推荐</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70"
+             alt="国产视频高清专区首页视觉：观众在客厅通过大屏观看国产剧集在线播放">
+        <figcaption class="cap">国产视频高清专区 · 大屏与移动端同步观看，随时切换进度</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-label="专区数据概览">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>8200+</b><span>国产剧集在线播放容量</span></div>
+        <div class="stat"><b>1460+</b><span>国产电影高清片源</span></div>
+        <div class="stat"><b>28</b><span>细分题材分类标签</span></div>
+        <div class="stat"><b>24h</b><span>热播内容持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播推荐 + 筛选 -->
+  <section id="shows" aria-labelledby="shows-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="shows-title">热播推荐：国产好内容集中上线</h2>
+          <p>以下为在线观看专区国产近期关注度较高的内容，可按题材标签筛选，支持点赞与收藏，方便下次在国产视频高清专区继续观看。</p>
+        </div>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧集">国产剧集</button>
+        <button class="chip" data-filter="电影">国产电影</button>
+        <button class="chip" data-filter="综艺">国产综艺</button>
+        <button class="chip" data-filter="纪录片">国产纪录片</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="剧集" data-title="归途的站台 现实题材 国产剧集">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70"
+                 alt="国产剧集在线播放《归途的站台》海报，站台与列车构图">
+            <span class="card-tag">国产剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>归途的站台</h3>
+            <p>现实题材国产剧集，围绕两代铁路人的坚守展开，节奏克制、表演扎实，适合喜欢慢热叙事的观众在国产视频高清专区追看。</p>
+            <div class="card-meta"><span>更新至 24 集</span><span>口碑 8.7</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="1264">♡ 点赞 1264</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="长街上的夏天 国产电影 青春">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70"
+                 alt="国产电影《长街上的夏天》宣传图，城市长街与黄昏光影">
+            <span class="card-tag">国产电影</span>
+          </div>
+          <div class="card-body">
+            <h3>长街上的夏天</h3>
+            <p>以城市街巷为舞台的国产电影，讲述毕业季几位伙伴的告别与重聚，画面明亮、配乐清新，是国产电影在线观看的合家欢选择。</p>
+            <div class="card-meta"><span>时长 118 分钟</span><span>口碑 8.2</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="874">♡ 点赞 874</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="灶台边的对话 国产综艺 生活">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70"
+                 alt="国产综艺《灶台边的对话》录制场景，厨房灶台与食材">
+            <span class="card-tag">国产综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>灶台边的对话</h3>
+            <p>生活向国产综艺，每期请一组嘉宾完成一桌家常菜并聊聊各自的成长故事。轻松不吵闹，适合在国产视频高清专区边吃饭边看。</p>
+            <div class="card-meta"><span>更新至 9 期</span><span>口碑 8.4</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="712">♡ 点赞 712</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-title="云溪书院 国产剧集 古装">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="古装国产剧集《云溪书院》外景，山间书院与云雾">
+            <span class="card-tag">国产剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>云溪书院</h3>
+            <p>古装题材国产剧集，以书院育人为主线，人物群像饱满、服化道考究。在线观看专区国产为它准备了逐集剧情简介与人物关系提示。</p>
+            <div class="card-meta"><span>更新至 32 集</span><span>口碑 8.9</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="1583">♡ 点赞 1583</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-title="手艺人的清晨 国产纪录片 人文">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=700&q=70"
+                 alt="国产纪录片《手艺人的清晨》画面，手艺人工作台与工具">
+            <span class="card-tag">国产纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人的清晨</h3>
+            <p>人文向国产纪录片，走进十座城市的传统作坊，记录清晨第一道工序。镜头安静、信息量充足，是国产视频高清专区里口碑稳定的长线作品。</p>
+            <div class="card-meta"><span>共 12 集</span><span>口碑 9.1</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="498">♡ 点赞 498</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="海雾信号 国产电影 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70"
+                 alt="悬疑国产电影《海雾信号》海报视觉，雾气笼罩的海岸灯塔">
+            <span class="card-tag">国产电影</span>
+          </div>
+          <div class="card-body">
+            <h3>海雾信号</h3>
+            <p>悬疑向国产电影，以海岸灯塔的一段异常信号展开推理线索。叙事紧凑、反转合理，适合想找国产电影在线观看的观众一次看完。</p>
+            <div class="card-meta"><span>时长 106 分钟</span><span>口碑 8.5</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="921">♡ 点赞 921</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的内容，试试更换关键词或切换题材标签。</p>
+      <p class="search-hint" id="searchHint">共 6 条推荐内容，可按上方标签或搜索框实时筛选。</p>
+    </div>
+  </section>
+
+  <!-- 观看指南文章 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="guide-title">观看指南：如何用好在线观看专区国产</h2>
+          <p>从检索、筛选到收藏，一篇讲清国产视频高清专区的使用方法与内容脉络。</p>
+        </div>
+      </div>
+
+      <div class="article-grid">
+        <article class="article-main">
+          <h2>国产内容怎么选：三类人群的观看路径</h2>
+          <p>
+            进入在线观看专区国产后，最有效的方式是先明确自己想要的类型，再用题材标签与口碑排序做二次筛选。
+            国产剧集在线播放适合有连续时间的观众，通常以每集 40 至 45 分钟的节奏推进主线；国产电影更强调一次成型的叙事体验，
+            适合周末晚间集中观看；国产综艺与国产纪录片则适合碎片时间，单集独立、进入门槛低。
+          </p>
+          <h3>第一步：用关键词快速定位</h3>
+          <p>
+            搜索框支持剧名、题材与主创姓名三类关键词。输入“古装”“现实”“悬疑”等题材词，系统会给出对应的国产剧集与国产电影组合结果；
+            输入具体剧名则可以直达播放页。为了保证检索准确，建议用两到四个汉字的核心词，避免过长句子。
+          </p>
+          <h3>第二步：看节奏与口碑</h3>
+          <p>
+            在线观看专区国产在每张内容卡片上标注更新集数、单集时长与综合口碑，帮助判断“能不能追”。
+            口碑在 8.6 分以上的国产剧集大多已完成完整叙事结构，适合一次追完；8.0 至 8.5 分区间多为轻量作品，
+            可以随手点开一集试看，再决定是否收藏。
+          </p>
+          <h3>第三步：收藏与续看</h3>
+          <p>
+            点击卡片下方的收藏按钮后，状态会即时变为已收藏，下次进入国产视频高清专区可直接从收藏列表继续。
+            点赞则会记录你的偏好方向，后续在同一题材标签下会优先呈现相近作品，减少反复翻找的时间。
+          </p>
+          <h3>第四步：网络与设备选择</h3>
+          <p>
+            国产视频高清专区对带宽的要求并不高，移动端建议开启清晰度自适应，弱网环境下会自动降码率以保证连播不中断；
+            电视大屏端则推荐优先选择高清源，配合家庭宽带可获得更稳定的国产剧集在线播放体验。
+            观看过程中如出现画面卡顿，先切换一次清晰度再返回，多数情况即可恢复。
+          </p>
+          <p>
+            需要说明的是，在线观看专区国产对内容做了统一的内容分级与观看提示，部分涉及历史题材的国产剧集会提供背景说明，
+            帮助观众在追剧的同时补充相关语境知识，这也是国产视频高清专区在内容组织上持续优化的方向。
+          </p>
+        </article>
+
+        <aside class="sidebar">
+          <div class="side-card">
+            <h3>本周热度榜</h3>
+            <ul class="side-list">
+              <li><span class="rank">1</span><a href="#shows">云溪书院 · 古装国产剧集</a></li>
+              <li><span class="rank">2</span><a href="#shows">归途的站台 · 现实题材</a></li>
+              <li><span class="rank">3</span><a href="#shows">海雾信号 · 悬疑国产电影</a></li>
+              <li><span class="rank">4</span><a href="#shows">手艺人的清晨 · 人文纪录片</a></li>
+              <li><span class="rank">5</span><a href="#shows">灶台边的对话 · 生活综艺</a></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>专区小贴士</h3>
+            <ul class="side-list">
+              <li>使用半角或全角输入均可，系统自动归一化处理。</li>
+              <li>收藏与点赞状态在本次浏览会话内保持可见反馈。</li>
+              <li>移动端点击右上角菜单可折叠展开导航。</li>
+              <li>页面底部提供回到顶部按钮，长列表浏览更省力。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="news-title">更新资讯与内容解析</h2>
+          <p>关于国产剧集在线播放、国产电影与国产综艺的更新动态与看点解析，帮助你判断哪一部值得优先打开。</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-cat="剧集" data-title="十二月更新 国产剧集 排期">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=700&q=70"
+                 alt="国产剧集十二月更新排期配图，电影场记板与日程">
+            <span class="card-tag">更新动态</span>
+          </div>
+          <div class="card-body">
+            <h3>十二月国产剧集更新排期观察</h3>
+            <p>本月在线观看专区国产新增现实题材与古装题材各一部，均采用周更加会员提前看的排播方式。国产剧集在线播放页面已同步更新分集简介与剧情提示。</p>
+            <div class="card-meta"><span>2026/12/01</span><span>剧集</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="366">♡ 点赞 366</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-title="国产电影 长线放映 口碑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70"
+                 alt="国产电影长线放映口碑解析配图，影院银幕与观众席">
+            <span class="card-tag">内容解析</span>
+          </div>
+          <div class="card-body">
+            <h3>国产电影的口碑长线为何越来越稳</h3>
+            <p>近两年国产电影在线观看的复看率提升明显，中小成本作品凭借扎实剧作在国产视频高清专区积累口碑，形成“先口碑、后热度”的传播路径。</p>
+            <div class="card-meta"><span>2026/11/26</span><span>电影</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="289">♡ 点赞 289</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-title="国产综艺 慢节奏 生活">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=70"
+                 alt="国产综艺慢节奏生活类节目解析配图，咖啡与桌面">
+            <span class="card-tag">看点解析</span>
+          </div>
+          <div class="card-body">
+            <h3>慢节奏国产综艺的吸引力在哪里</h3>
+            <p>生活向国产综艺减少了强冲突剪辑，转向真实对话与日常细节，在在线观看专区国产中形成了稳定的观看人群，尤其受通勤与睡前时段欢迎。</p>
+            <div class="card-meta"><span>2026/11/18</span><span>综艺</span></div>
+          </div>
+          <div class="card-foot">
+            <button class="icon-btn like-btn" data-count="241">♡ 点赞 241</button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="faq" style="margin-top:1.6rem" id="faq">
+        <div class="sec-head" style="margin-bottom:.8rem">
+          <div>
+            <h2 style="font-size:1.3rem">常见问题</h2>
+          </div>
+          <button class="btn btn-ghost" id="openSubmit" type="button">内容投稿入口</button>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            在线观看专区国产需要注册才能观看吗？<span class="plus">+</span>
+          </button>
+          <div class="faq-a">基础观看无需注册，直接打开内容页即可播放。注册后可以同步收藏列表与观看进度，在手机、平板与电视端之间切换时更方便继续国产剧集在线播放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            国产视频高清专区的清晰度如何选择？<span class="plus">+</span>
+          </button>
+          <div class="faq-a">播放器默认开启自适应，会跟踪当前带宽自动切换清晰度。若网络稳定且设备支持，可手动选择高清源获得更锐利的画面细节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么搜索不到某部国产电影？<span class="plus">+</span>
+          </button>
+          <div class="faq-a">多数情况是输入了过长句子或包含多余符号。建议只输入剧名中的两到四个核心汉字，或改用题材词如“悬疑”“现实”“古装”进行筛选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            点赞和收藏有什么区别？<span class="plus">+</span>
+          </button>
+          <div class="faq-a">点赞用于表达对内容的认可，会在卡片上显示计数变化；收藏用于建个人片单，方便后续在国产视频高清专区快速找回。两者可同时使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            xxx
+          </button>
+          <div class="faq-a">可在国产视频高清专区底部的内容投稿入口提交片单线索或题材建议。我们会结合国产电影在线观看的热度与观众反馈，评估后纳入后续专题。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>在线观看专区国产</h4>
+        <p>专注国产剧集、国产电影、国产综艺与国产纪录片的内容聚合与观看体验优化，持续整理清晰可靠的国产视频高清专区。页面内容随更新节奏调整，欢迎收藏本页便于回访。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#shows">热播推荐</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li>国产剧集在线播放</li>
+          <li>国产电影在线观看</li>
+          <li>国产综艺与纪录片</li>
+          <li>国产视频高清专区专题</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 在线观看专区国产 · 国产内容聚合与观看指南</span>
+      <span>页面更新日期：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">内容投稿入口</h3>
+    <p style="font-size:.9rem;color:#4a5a6b;margin:.2rem 0 .4rem">推荐你想看到的国产剧集、国产电影或国产综艺，我们会评估后安排上线。</p>
+    <label for="subName" style="font-size:.86rem;color:#4a5a6b">内容名称</label>
+    <input id="subName" type="text" placeholder="例如：云溪书院 第二季">
+    <label for="subNote" style="font-size:.86rem;color:#4a5a6b;display:block;margin-top:.7rem">补充说明</label>
+    <textarea id="subNote" placeholder="题材、主创或希望看到的看点方向"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.dataset.count, 10);
+      var isLiked = like.classList.toggle('liked');
+      like.classList.toggle('is-on', isLiked);
+      like.textContent = isLiked ? '♥ 已赞 ' + (base + 1) : '♡ 点赞 ' + base;
+      showToast(isLiked ? '已点赞，感谢你的反馈' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('is-on');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在片单中查看' : '已取消收藏');
+    }
+  });
+
+  /* 标签筛选 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchHint = document.getElementById('searchHint');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchCat = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var matchQuery = !currentQuery || text.indexOf(currentQuery) > -1;
+      var ok = matchCat && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.style.display = shown ? 'none' : 'block';
+    searchHint.textContent = '当前显示 ' + shown + ' 条内容' + (currentQuery ? '，关键词“' + currentQuery + '”' : '') + '。';
+  }
+
+  var filters = document.getElementById('filters');
+  filters.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    filters.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    chip.classList.add('active');
+    currentFilter = chip.dataset.filter;
+    applyFilter();
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery){ showToast('已按“' + searchInput.value.trim() + '”筛选内容'); }
+    var shows = document.getElementById('shows');
+    if(currentQuery){ shows.scrollIntoView({behavior:'smooth'}); }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery = ''; applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('subName').focus();
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){ showToast('请先填写内容名称'); return; }
+    modal.classList.remove('show');
+    document.getElementById('subName').value = '';
+    document.getElementById('subNote').value = '';
+    showToast('投稿已提交，感谢推荐');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else { backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
